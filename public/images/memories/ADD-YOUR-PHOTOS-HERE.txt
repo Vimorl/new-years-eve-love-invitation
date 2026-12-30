@@ -1,0 +1,1 @@
+Put memory-01.jpg, memory-02.jpg, memory-03.jpg here, then edit captions and paths in src/data/invitationData.js.
